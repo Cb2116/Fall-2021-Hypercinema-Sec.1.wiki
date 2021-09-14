@@ -1,0 +1,7 @@
+## Watch [The Danger of a Single Story](https://www.ted.com/talks/chimamanda_adichie_the_danger_of_a_single_story/transcript?language=en#t-1123047) by Chimamanda Ngozi Adichie and write a response on your blog.
+
+After listening to the speech, I felt a huge impact. This feeling did not come from the impassioned voice of the speaker Chimamanda Ngozi Adichie, nor her deterrent appearance, but what she wanted to convey to the audience: the single story is dangerous.
+
+As she said, a single story derives stereotypes, and the problem with stereotypes is not that they are untrue, but that they are incomplete. They made single story the only story. From one country to the whole world, too many disputes are caused by stereotypes. Unfairness to women, resistance to LGBTQ groups, discrimination against race, etc.
+
+In this fast-paced era, there are very few people who are willing to stop and listen carefully to the full story. I hope everyone can, like the speaker Chimamanda Ngozi Adichie, realize that stories, especially multiple stories, are more important. Stories have always been used to deprive, to slander. But stories can also empower and humanize. A story can destroy the dignity of a clan, but it can also repair the dignity that has been destroyed.
