@@ -20,20 +20,20 @@ As early as 2007, the birth of Hatsune Miku surprised the world. It turns out th
 
 At the opening ceremony of the 2018 League of Legends World Finals held in Incheon, South Korea in 2018, the K/DA virtual characters and their respective voiced roles performed a stage performance in the form of augmented reality. The balance of real and virtual elements in the real-world performance environment brings the most realistic experience to the audience. The augmented reality versions of the characters could perform acts a human could not achieve, such as Ahri flying onto the stage, whilst a human singer has "a certain raw human element" that can't yet be captured by a virtual performer. And the cooperation between the virtual characters and the real performers can be seamless. 
 
-In my opinion, the existence of K/DA and their performances have broken people’s traditional impressions of stars and stage performances. They can totally be called the media produced by technology.
+In my opinion, the existence of K/DA and their performances have broken people’s traditional impressions of stars and stage performances. They can totally be called the media produced by technology (Click picture👇).
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/121218099_702491797050932_6159938892914967580_n.jpeg"> 
+ <a href="https://www.youtube.com/watch?v=p9oDlvOV3qs"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"></a>
 </p>
 
 **What can you find about how this was made (if you can)? If it’s machine learning based can you find information about the data set used to train it?**
 
 The name "K/DA" is an in-game term in League of Legends that refers to a player's kills, deaths, and assists. The creation of K/DA was based in part on the desire of Riot Games, League's developers to "see their company more as a full-fledged music label in the future".
 
-Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media (Click picture👇).
+Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media.
 
 <p align="center">
- <a href="https://www.youtube.com/watch?v=p9oDlvOV3qs"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"></a>
+ <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/121218099_702491797050932_6159938892914967580_n.jpeg"> 
 </p>
 
 **What are the ethical ramifications of this specific example (if any)?**
