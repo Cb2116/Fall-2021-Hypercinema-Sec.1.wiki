@@ -4,4 +4,4 @@
 
 ## [🎙 Week 2 Blog](https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/wiki/Week-2-Blog)
 
-## [👩🏻‍🎤 Week 3 Blog]()
+## [👩🏻‍🎤 Week 3 Blog](https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/wiki/Week-3-Blog)
