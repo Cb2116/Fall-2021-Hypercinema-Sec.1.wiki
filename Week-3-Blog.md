@@ -6,11 +6,13 @@ Find an example of synthetic media (marketing, art, entertainment, ???) Go beyon
 * What can you find about how this was made (if you can)? If it’s machine learning based can you find information about the data set used to train it?
 * What are the ethical ramifications of this specific example (if any)?
 
+## K/DA
+
+K/DA is a virtual K-pop–inspired girl group consisting of four themed versions of League of Legends characters: Ahri, Akali, Evelynn, and Kai'Sa. These characters were dubbed by multiple female singers from different countries. K/DA was developed by Riot Games, the company behind League of Legends, and unveiled at the 2018 League of Legends World Championship with an augmented reality live performance of their first song, "Pop/Stars". A music video of the song uploaded to YouTube subsequently went viral, surpassing 100 million views in one month and reaching 400 million views and topping Billboard's World Digital Song Sales chart.
+
 <p align="center">
  <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/KDA_ALL_OUT_Group_Photo_2.jpeg" width="700" height="350"> 
 </p>
-
-**K/DA:** K/DA is a virtual K-pop–inspired girl group consisting of four themed versions of League of Legends characters: Ahri, Akali, Evelynn, and Kai'Sa. These characters were dubbed by multiple female singers from different countries. K/DA was developed by Riot Games, the company behind League of Legends, and unveiled at the 2018 League of Legends World Championship with an augmented reality live performance of their first song, "Pop/Stars". A music video of the song uploaded to YouTube subsequently went viral, surpassing 100 million views in one month and reaching 400 million views and topping Billboard's World Digital Song Sales chart. 
 
 **Why do you consider this synthetic media?**
 
@@ -20,12 +22,24 @@ At the opening ceremony of the 2018 League of Legends World Finals held in Inche
 
 In my opinion, the existence of K/DA and their performances have broken people’s traditional impressions of stars and stage performances. They can totally be called the media produced by technology.
 
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/121218099_702491797050932_6159938892914967580_n.jpeg"> 
+</p>
+
 **What can you find about how this was made (if you can)? If it’s machine learning based can you find information about the data set used to train it?**
 
 The name "K/DA" is an in-game term in League of Legends that refers to a player's kills, deaths, and assists. The creation of K/DA was based in part on the desire of Riot Games, League's developers to "see their company more as a full-fledged music label in the future".
 
 Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media.
 
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"> 
+</p>
+
 **What are the ethical ramifications of this specific example (if any)?**
 
 In the future, perhaps virtual idols will replace real idols. Because of their perfect looks, figure, and standard dance moves, the agency will feel that this will reduce the time and money costs of training real idols. Teenagers may also feel that becoming famous will no longer be a matter of hard work and talent.
+
+<p align="center">
+ <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/EkoeA0KVgAAO7oq.jpeg"> 
+</p>
