@@ -33,7 +33,7 @@ The name "K/DA" is an in-game term in League of Legends that refers to a player'
 Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media.
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"> 
+ <a href="https://www.youtube.com/watch?v=p9oDlvOV3qs"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"></a>
 </p>
 
 **What are the ethical ramifications of this specific example (if any)?**
