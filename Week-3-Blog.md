@@ -11,7 +11,7 @@ Find an example of synthetic media (marketing, art, entertainment, ???) Go beyon
 K/DA is a virtual K-pop–inspired girl group consisting of four themed versions of League of Legends characters: Ahri, Akali, Evelynn, and Kai'Sa. These characters were dubbed by multiple female singers from different countries. K/DA was developed by Riot Games, the company behind League of Legends, and unveiled at the 2018 League of Legends World Championship with an augmented reality live performance of their first song, "Pop/Stars". A music video of the song uploaded to YouTube subsequently went viral, surpassing 100 million views in one month and reaching 400 million views and topping Billboard's World Digital Song Sales chart.
 
 <p align="center">
- <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/KDA_ALL_OUT_Group_Photo_2.jpeg" width="700" height="350"> 
+ <img src=https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/E7jYNpOXoAEn9e0.jpeg> 
 </p>
 
 **Why do you consider this synthetic media?**
