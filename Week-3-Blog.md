@@ -30,7 +30,7 @@ In my opinion, the existence of K/DA and their performances have broken peopleâ€
 
 The name "K/DA" is an in-game term in League of Legends that refers to a player's kills, deaths, and assists. The creation of K/DA was based in part on the desire of Riot Games, League's developers to "see their company more as a full-fledged music label in the future".
 
-Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media.
+Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media (Click pictureðŸ‘‡).
 
 <p align="center">
  <a href="https://www.youtube.com/watch?v=p9oDlvOV3qs"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/3_kda_opening_ceremony_0_0.jpeg"></a>
