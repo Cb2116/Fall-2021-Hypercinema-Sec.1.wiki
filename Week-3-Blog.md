@@ -22,10 +22,9 @@ In my opinion, the existence of K/DA and their performances have broken people�
 
 **What can you find about how this was made (if you can)? If it’s machine learning based can you find information about the data set used to train it?**
 
-“K/DA”是《英雄联盟》游戏术语，指玩家的击杀、死亡和助攻[3]。最初，《英雄联盟》的开发者Riot Games希望他们的公司能够在未来成为一个成熟的音乐公司，K/DA乐队应运而生[15]。坦图拉表示，尽管创办K/DA的提议最初在2017年的某个时候产生[5]，但背后的概念“已经酝酿了大约五年”。Rito想要打造“《英雄联盟》版的街头霸王”，希望“Riot召集的音乐人们能够为这支由游戏角色组成的乐队带来音乐[5]。
+The name "K/DA" is an in-game term in League of Legends that refers to a player's kills, deaths, and assists. The creation of K/DA was based in part on the desire of Riot Games, League's developers to "see their company more as a full-fledged music label in the future".
 
-他们的制作原理就是由真人歌手为四位游戏角色配音而创建的一个网络虚拟女团。由他们背后的公司为他们管理社交平台上与粉丝的互动，音乐和视频的作品，以及新闻媒体的话题讨论度。
-
+Their production principle is an online virtual girl group created by real singers dubbing four game characters. The company behind them manages their interactions with fans on social platforms, music and video works, and topic discussions in the news media.
 
 **What are the ethical ramifications of this specific example (if any)?**
 
