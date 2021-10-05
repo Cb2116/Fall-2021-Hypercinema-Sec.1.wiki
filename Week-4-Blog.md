@@ -28,4 +28,4 @@ What if the person is in the shape of a dog and the dog is in the shape of a per
 
 What if cats and fish swap shapes, who is whose food?
 
-I want to use this model to explore the influence of shape on a thing.
+**I want to use this model to explore the influence of shape on the relationship of things.**
