@@ -29,3 +29,7 @@ What if the person is in the shape of a dog and the dog is in the shape of a per
 What if cats and fish swap shapes, who is whose food?
 
 **I want to use this model to explore the influence of shape on the relationship of things.**
+
+## Model + concept of other members of the group
+
+[Stop And Smell The Roses](https://yz7720.wixsite.com/website/post/stop-and-smell-the-roses)
