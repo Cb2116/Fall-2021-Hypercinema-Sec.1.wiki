@@ -30,6 +30,10 @@ What if cats and fish swap shapes, who is whose food?
 
 **I want to use this model to explore the influence of shape on the relationship of things.**
 
+<p align="">
+ <img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images/%E6%88%AA%E5%B1%8F2021-10-05%20%E4%B8%8A%E5%8D%8811.27.11.png" width="700" height="500">
+</p>
+
 # Model + concept of other members of the group
 
 ## [Stop And Smell The Roses](https://yz7720.wixsite.com/website/post/stop-and-smell-the-roses)
