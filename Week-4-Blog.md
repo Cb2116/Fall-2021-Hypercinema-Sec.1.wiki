@@ -27,3 +27,5 @@ What if the house is made of pizza?
 What if the person is in the shape of a dog and the dog is in the shape of a person, who is the owner, and who is the pet?
 
 What if cats and fish swap shapes, who is whose food?
+
+I want to use this model to explore the influence of shape on a thing.
