@@ -36,5 +36,5 @@ What if cats and fish swap shapes, who is whose food?
 
 # Model + concept of other members of the group
 
-## [Stop And Smell The Roses](https://yz7720.wixsite.com/website/post/stop-and-smell-the-roses)
-## [Week4 – Synthetic Media Tests and ideas](https://wp.nyu.edu/junelan/2021/10/05/week4-synthetic-media-tests-and-ideas/)
+## [Stop And Smell The Roses](https://yz7720.wixsite.com/website/post/stop-and-smell-the-roses) -- Yiting Zeng 
+## [Week4 – Synthetic Media Tests and ideas](https://wp.nyu.edu/junelan/2021/10/05/week4-synthetic-media-tests-and-ideas/) -- Zijun Lan (June)
