@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
- <a href="https://drive.google.com/file/d/1ew5wsDA4CxzOa3mp8JBgGQhMuPvtaWfT/view?usp=sharing"><img src="hhttps://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%832.png"></a>
+ <a href="https://drive.google.com/file/d/1ew5wsDA4CxzOa3mp8JBgGQhMuPvtaWfT/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%832.png"></a>
 </p>
 
 我们在网络上收集了室内的一些背景视频，大自然的背景视频，以及宇宙的背景视频。
