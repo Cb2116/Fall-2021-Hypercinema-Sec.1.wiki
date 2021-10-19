@@ -2,13 +2,21 @@
 
 ## Lost Stars
 
-
+<p align="center">
+ <a href="https://drive.google.com/file/d/1Jh4R5sQTIhHZa6jdokAxOu78vhPonS6I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E5%B0%81%E9%9D%A2.png"></a>
+</p>
 
 ## Documentation of the project
 
 我们去地铁站拍摄了大量的低头看手机的乘客的视频。
 
-【乘客视频】
+<p align="center">
+ <a href="https://drive.google.com/file/d/1SwoMC5nwDU2bSPf4DVb5RRc45IcUB81E/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E8%A7%86%E9%A2%911.png"></a>
+</p>
+
+<p align="center">
+ <a href="https://drive.google.com/file/d/10QsiZGT8C1SxNCYMfgP-UIWjw_HXtn1o/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E8%A7%86%E9%A2%912.png"></a>
+</p>
 
 我们使用Runway的绿屏幕将乘客单独保存下来。
 
