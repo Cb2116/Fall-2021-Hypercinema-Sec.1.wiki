@@ -8,8 +8,6 @@
 
 ## Documentation of the project
 
-我们去地铁站拍摄了大量的低头看手机的乘客的视频。
-
 <p align="center">
  <a href="https://drive.google.com/file/d/1SwoMC5nwDU2bSPf4DVb5RRc45IcUB81E/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E8%A7%86%E9%A2%911.png"></a>
 </p>
@@ -18,7 +16,7 @@
  <a href="https://drive.google.com/file/d/10QsiZGT8C1SxNCYMfgP-UIWjw_HXtn1o/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E8%A7%86%E9%A2%912.png"></a>
 </p>
 
-我们使用Runway的绿屏幕将乘客单独保存下来。
+**We went to the subway station to shoot a lot of videos of passengers looking down at their phones.**
 
 <p align="center">
  <a href="https://drive.google.com/file/d/1jBBfrSKoPvcp5FRGQbuczOOGFzcm05xI/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%831.png"></a>
@@ -28,7 +26,7 @@
  <a href="https://drive.google.com/file/d/1ew5wsDA4CxzOa3mp8JBgGQhMuPvtaWfT/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%832.png"></a>
 </p>
 
-我们在网络上收集了室内的一些背景视频，大自然的背景视频，以及宇宙的背景视频。
+**We use Runway's green screen to save passengers individually.**
 
 <p align="center">
  <a href="https://drive.google.com/file/d/1siHDX-LthsdidT6VLBYh0O6Jv4AqEbh-/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%911.png"></a>
@@ -38,19 +36,23 @@
  <a href="https://drive.google.com/file/d/1UJv-W-LnOB6cNgXbqzIrfCY_AL0lwjTh/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%912.png"></a>
 </p>
 
-我们使用Adpbe Premiere将乘客放到背景视频中。
+**We collected some indoor background videos, nature background videos, and universe background videos on the Internet.**
 
 <p align="center">
  <a href="https://drive.google.com/file/d/1VAsmakondaq7Yga6CO6-MkhbbEDjrVqr/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%2B%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%91.png"></a>
 </p>
 
-最种我们将小组成员每个人的部分拼接到了一起，完成了我们的最终项目。
+**We use Adobe Premiere to put passengers in the background video.**
 
 <p align="center">
  <a href="https://drive.google.com/file/d/1Jh4R5sQTIhHZa6jdokAxOu78vhPonS6I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E5%B0%81%E9%9D%A2.png"></a>
 </p>
 
+**In the end, we stitched together the parts of each of the team members and completed our final project.**
+
 ## What is the concept?
+
+Inspired by the outage of Facebook, Instagram, and WhatsApp on Oct 5, 2021, which reminded us how much time we have spent every day on the screen. Do you really need to connect to the internet 24 hours 7 days? What if the time we spend staring at our phones was used differently? What have you missed from the world around you when you are too focused on the screen? In this project, we documented people on New York City subways who were extremely focused on their phones. By adding them to different scenes, from indoor to outdoor areas, we want to emphasize that stopping swiping your phone, and starting paying attention to your precious surroundings is vital for forming a healthy society. Otherwise, we are just lonely stars rotating in the endless universe, where there is no connection but only darkness. 
 
 ## How did you go about creating it?
 
@@ -60,12 +62,12 @@ To access the Green Screen tool in Sequel, drag a clip into the timeline and sel
 
 Once Green Screen is opened, it's time to create your keyframes. These will be the video frames that anchor your subject to assist with tracking throughout the clip. This tutorial goes through the process a bit more in-depth. Happy rotoscoping!
 
-我们以当代年轻人沉迷于手机而忽略了沿途的风景，身边的朋友，成为一个个迷失的星星为主题， 将人与不同的场景相结合。我们虽然我们的项目用到的技术实际非常简单，但我们我们希望可以让人们在观赏奇妙视觉的同时，还可以深思当代不健康的生活习惯。
+We take the contemporary young people who are addicted to mobile phones, ignoring the scenery and friends around them, and eventually become lost stars. Although the model used in our project is actually very simple, we hope that while watching the magic vision, people can also think deeply about contemporary unhealthy living habits.
 
 ## What was successful and what was unsuccessful?
 
-对于我做的大自然背景的部分，成功的部分是我很喜欢我选择的背景视频，他们包括寂静和优美的森林，也包括力量和朝气的海滩日出，which我觉得他们完全可以来代表美好的环境。不成功的点在于我没有将低头看手机的乘客扣图扣得更完美。你依然可以看到他们身体周围残留的阴影。
+For the part of nature that I did, the successful part is that I like the background videos I chose very much. They include quiet and beautiful forests, as well as powerful and energetic beach sunrises, which I think they can completely represent the beautiful environment. The unsuccessful part is that I did not buckle the pictures of passengers looking down at their phones more perfectly. You can still see the remaining shadows around their bodies.
 
 ## How would you approach the project differently knowing what you know now?
 
-如果我有更多的时间，我希望可以将低头看手机的乘客更完美的融入到不同的场景中。例如在雨林中会有小鸟飞到人的周围，在海滩上当海浪冲到人的脚下时会产生波纹。最重要的是人要有阴影在身边！
+If I have more time, I hope that passengers who look down at their phones can be more perfectly integrated into different scenes. For example, in the rain forest, there will be small birds flying around people, and on the beach when the waves rush to people’s feet, they will produce ripples. The most important thing is that people should have shadows around them!
