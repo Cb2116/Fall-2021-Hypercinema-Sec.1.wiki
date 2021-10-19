@@ -3,7 +3,7 @@
 ## Lost Stars
 
 <p align="center">
- <a href="https://drive.google.com/file/d/1Jh4R5sQTIhHZa6jdokAxOu78vhPonS6I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E5%B0%81%E9%9D%A2.png"></a>
+ <a href="https://drive.google.com/file/d/1Jh4R5sQTIhHZa6jdokAxOu78vhPonS6I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E6%88%AA%E5%B1%8F2021-10-19%20%E4%B8%8B%E5%8D%8812.07.38.png"></a>
 </p>
 
 ## Documentation of the project
