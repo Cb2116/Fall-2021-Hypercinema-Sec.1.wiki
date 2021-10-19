@@ -20,19 +20,35 @@
 
 我们使用Runway的绿屏幕将乘客单独保存下来。
 
-【乘客绿布】
+<p align="center">
+ <a href="https://drive.google.com/file/d/1jBBfrSKoPvcp5FRGQbuczOOGFzcm05xI/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%831.png"></a>
+</p>
+
+<p align="center">
+ <a href="https://drive.google.com/file/d/1ew5wsDA4CxzOa3mp8JBgGQhMuPvtaWfT/view?usp=sharing"><img src="hhttps://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%E7%BB%BF%E5%B8%832.png"></a>
+</p>
 
 我们在网络上收集了室内的一些背景视频，大自然的背景视频，以及宇宙的背景视频。
 
-【背景视频】
+<p align="center">
+ <a href="https://drive.google.com/file/d/1siHDX-LthsdidT6VLBYh0O6Jv4AqEbh-/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%911.png"></a>
+</p>
+
+<p align="center">
+ <a href="https://drive.google.com/file/d/1UJv-W-LnOB6cNgXbqzIrfCY_AL0lwjTh/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%912.png"></a>
+</p>
 
 我们使用Adpbe Premiere将乘客放到背景视频中。
 
-【乘客+背景视频】
+<p align="center">
+ <a href="https://drive.google.com/file/d/1VAsmakondaq7Yga6CO6-MkhbbEDjrVqr/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E4%B9%98%E5%AE%A2%2B%E8%83%8C%E6%99%AF%E8%A7%86%E9%A2%91.png"></a>
+</p>
 
 最种我们将小组成员每个人的部分拼接到了一起，完成了我们的最终项目。
 
-【最终项目】
+<p align="center">
+ <a href="https://drive.google.com/file/d/1Jh4R5sQTIhHZa6jdokAxOu78vhPonS6I/view?usp=sharing"><img src="https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/blob/main/Images%20Project2/%E5%B0%81%E9%9D%A2.png"></a>
+</p>
 
 ## What is the concept?
 
