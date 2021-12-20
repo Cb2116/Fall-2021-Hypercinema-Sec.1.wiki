@@ -14,4 +14,4 @@
 
 ## [🎤 Week 9 Blog](https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/wiki/Week-9-Blog)
 
-## [🎤 Week 14 Blog](https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/wiki/Week-14-Blog)
+## [🥡 Week 14 Blog](https://github.com/Cb2116/Fall-2021-Hypercinema-Sec.1/wiki/Week-14-Blog)
